@@ -3,7 +3,7 @@
 
 package:
   name: r-paws.customer.engagement
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8902ebb4ea06bb394c828ce43c713ba7410afd7fb466dca3deee7ff335e1778d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
